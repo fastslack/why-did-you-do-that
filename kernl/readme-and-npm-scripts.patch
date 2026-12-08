@@ -1,0 +1,45 @@
+diff --git a/README.md b/README.md
+index e6985198..e7200695 100644
+--- a/README.md
++++ b/README.md
+@@ -152,6 +152,25 @@ Real data. Real actions. On your machine — not in someone else's cloud.
+ | 🧩 **Endlessly extensible** | Everything is a module. Ship your own as a portable `.kernl` package. |
+ | 📊 **103 tools installed, 71 modules bundled** | One surface for your whole life — not fifteen disconnected apps. Enable everything and you pass 290 tools. |
+ 
++## 🕸️ "Why did you do that?" — memory that knows *when*
++
++Agents that act for you will act on something stale sooner or later. Most memory layers can only say what an agent believes **now**, so when you ask *why*, there is no honest answer.
++
++Kernl's memory is a graph, embedded in the process with [Relate](https://relatedb.ai) — no database server to run. It keeps:
++
++- **Facts with two timelines.** For each fact: when it was true in the world, and when Kernl learned it. A job change is a *change* dated the day it happened, not a *correction*. So Kernl can tell **late information** from a **wrong belief**. `(:Fact)-[:ABOUT]->(:Person)`, `(:Fact)-[:REPLACES {how}]->(:Fact)`.
++- **Who did what.** Every tool call an agent makes is on record and projected into the graph as `(:AgentRun)-[:TOUCHED {tool}]->(n)`. "Who changed this contact?" is one hop.
++- **One person across sources.** Emails, phones and handles resolve to a single `(:Person)`. Duplicates are told apart through the facts — same name, and the new company is where the facts say she works now. Merges rewire the graph and keep a snapshot to undo them.
++
++Ask an agent why it sent a proposal to an old address. It calls `kernel_facts_explain` and answers from what Kernl believed at the time: *who* wrote that belief, *from what source*, *when* the truth changed, and *when* Kernl found out. Then it acts on what is true now and keeps the lesson.
++
++**Run it yourself, with your own LLM:** [`demo/`](demo/README.md) is a three-agent sales office (inbox → CRM → sales) that lives the story on a throwaway kernel. It checks the outcome in Kernl's own tables, and a judge's MCP agent can play the office from [`demo/PROMPT.md`](demo/PROMPT.md).
++
++```bash
++cd services/kernel
++npm run demo
++```
++
+ ## ⚔️ Kernl vs. the usual options
+ 
+ |  | Cloud AI assistants | A single MCP server | "Second brain" apps | **Kernl** |
+diff --git a/services/kernel/package.json b/services/kernel/package.json
+index 2a4d634d..01b1881d 100644
+--- a/services/kernel/package.json
++++ b/services/kernel/package.json
+@@ -45,7 +45,9 @@
+     "cli:dedup": "bun scripts/cli/run.ts contacts-dedup",
+     "cli:maint": "bun scripts/cli/run.ts maintenance-due",
+     "cli:cleanup": "bun scripts/cli/run.ts cleanup",
+-    "cli:export": "bun scripts/cli/run.ts export-summary"
++    "cli:export": "bun scripts/cli/run.ts export-summary",
++    "demo:explain": "bun scripts/demo-seed-explain.ts",
++    "demo": "bun scripts/demo-run.ts"
+   },
+   "dependencies": {
+     "@anthropic-ai/claude-agent-sdk": "^0.3.290",

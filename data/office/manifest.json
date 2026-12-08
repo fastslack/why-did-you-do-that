@@ -1,0 +1,305 @@
+{
+  "format_version": 5,
+  "next_node_id": 212,
+  "next_rel_id": 453,
+  "checkpoint_lsn": 324,
+  "commit_ts": 365,
+  "node_parts": [
+    {
+      "path": "nodes/0-262144-1aa652d7f9c3b6f4482681da6e97a1e2.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 212,
+      "bytes": 10172
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-262144-030d7e5672ffa017f386548ecef4b3a4.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 453,
+      "bytes": 8214
+    }
+  ],
+  "bytes_per_node": 47.9811320754717,
+  "bytes_per_rel": 18.132450331125828,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "agent_id",
+      "label": "Agent",
+      "property": "id#RANGE#agent_id"
+    },
+    {
+      "name": "fact_id",
+      "label": "Fact",
+      "property": "id#RANGE#fact_id"
+    },
+    {
+      "name": "handle_value",
+      "label": "Handle",
+      "property": "value#RANGE#handle_value"
+    },
+    {
+      "name": "lesson_id",
+      "label": "Lesson",
+      "property": "id#RANGE#lesson_id"
+    },
+    {
+      "name": "output_id",
+      "label": "Output",
+      "property": "id#RANGE#output_id"
+    },
+    {
+      "name": "person_id",
+      "label": "Person",
+      "property": "id#RANGE#person_id"
+    },
+    {
+      "name": "repair_id",
+      "label": "Repair",
+      "property": "id#RANGE#repair_id"
+    },
+    {
+      "name": "run_id",
+      "label": "Run",
+      "property": "id#RANGE#run_id"
+    },
+    {
+      "name": "signal_id",
+      "label": "Signal",
+      "property": "id#RANGE#signal_id"
+    }
+  ],
+  "constraints": [
+    {
+      "name": "agent_id",
+      "relationship": false,
+      "label": "Agent",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "fact_id",
+      "relationship": false,
+      "label": "Fact",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "handle_value",
+      "relationship": false,
+      "label": "Handle",
+      "properties": [
+        "value"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "lesson_id",
+      "relationship": false,
+      "label": "Lesson",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "output_id",
+      "relationship": false,
+      "label": "Output",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "person_id",
+      "relationship": false,
+      "label": "Person",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "repair_id",
+      "relationship": false,
+      "label": "Repair",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "run_id",
+      "relationship": false,
+      "label": "Run",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "signal_id",
+      "relationship": false,
+      "label": "Signal",
+      "properties": [
+        "id"
+      ],
+      "kind": "unique",
+      "property_type": null
+    }
+  ],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "agent_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Agent"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "fact_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Fact"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "handle_value": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Handle"
+        ],
+        "properties": [
+          "value"
+        ],
+        "with_properties": []
+      },
+      "lesson_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Lesson"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "output_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Output"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "person_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Person"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "repair_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Repair"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "run_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Run"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "signal_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Signal"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "agent_id": {},
+      "fact_id": {},
+      "handle_value": {},
+      "lesson_id": {},
+      "output_id": {},
+      "person_id": {},
+      "repair_id": {},
+      "run_id": {},
+      "signal_id": {}
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}

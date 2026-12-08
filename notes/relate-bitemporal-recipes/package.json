@@ -1,0 +1,9 @@
+{
+  "name": "relate-bitemporal-memory",
+  "private": true,
+  "type": "module",
+  "description": "Bi-temporal agent memory on Relate: five Cypher recipes",
+  "scripts": { "start": "bun bitemporal.ts" },
+  "dependencies": { "@relate/relate": "1.0.0" },
+  "license": "Apache-2.0"
+}

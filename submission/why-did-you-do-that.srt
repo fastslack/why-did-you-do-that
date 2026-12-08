@@ -1,0 +1,79 @@
+1
+00:00:00,300 --> 00:00:05,050
+On November 10th, an agent sent a proposal to the wrong company.
+
+2
+00:00:05,150 --> 00:00:11,370
+Ask it why, and most agent memory has nothing to say: it only keeps what it believes now.
+
+3
+00:00:11,770 --> 00:00:21,700
+This memory is a Relate graph, embedded in the app. Every fact keeps two clocks: when it was true, and when the memory learned it. Nothing is overwritten.
+
+4
+00:00:22,100 --> 00:00:27,810
+So it can replay the mistake. November 1st: Chloé changes jobs, and the memory turns red.
+
+5
+00:00:27,910 --> 00:00:31,940
+November 5th: the news arrives, and nobody links it to her.
+
+6
+00:00:32,040 --> 00:00:34,920
+November 10th: the agent sends.
+
+7
+00:00:35,020 --> 00:00:39,240
+The memory finds out on the 12th, eleven days behind.
+
+8
+00:00:39,640 --> 00:00:45,550
+Now the same day, asking first. Before sending, the agent asks its memory.
+
+9
+00:00:45,650 --> 00:00:52,910
+One read, three queries, a few milliseconds, finds a mail that names Chloé and nobody linked.
+
+10
+00:00:53,010 --> 00:00:56,560
+The agent holds the send, and writes to the right place.
+
+11
+00:00:58,300 --> 00:01:04,890
+Asking does not catch everything. When it still goes wrong, the memory kept both lines.
+
+12
+00:01:04,990 --> 00:01:06,840
+Why: a missed signal.
+
+13
+00:01:06,940 --> 00:01:12,140
+What to redo: three things, one by an agent that never read her record.
+
+14
+00:01:12,240 --> 00:01:16,650
+An ordinary memory overwrote the value: no answer.
+
+15
+00:01:17,050 --> 00:01:21,530
+Every answer is a Cypher query, one click away, with Relate's own timing.
+
+16
+00:01:21,630 --> 00:01:27,550
+And it is live: change the world, and the memory explains a mistake that did not exist a second ago.
+
+17
+00:01:27,950 --> 00:01:38,180
+The same memory is an MCP server. Claude, using only its tools, asks before sending: seven percent risk, not worth a check.
+
+18
+00:01:38,280 --> 00:01:44,920
+When the reply reveals a move, it records a change dated when it happened, and gets back what to redo.
+
+19
+00:01:45,320 --> 00:01:51,020
+It runs in your browser, on Relate's WebAssembly build, or with one npm install.
+
+20
+00:01:51,120 --> 00:01:57,360
+Memory that knows when, so agents can tell wrong from late from missed, and fix what follows.

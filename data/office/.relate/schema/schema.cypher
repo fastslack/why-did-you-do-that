@@ -1,0 +1,9 @@
+CREATE CONSTRAINT `agent_id` FOR (n:`Agent`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `fact_id` FOR (n:`Fact`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `handle_value` FOR (n:`Handle`) REQUIRE (n.`value`) IS UNIQUE;
+CREATE CONSTRAINT `lesson_id` FOR (n:`Lesson`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `output_id` FOR (n:`Output`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `person_id` FOR (n:`Person`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `repair_id` FOR (n:`Repair`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `run_id` FOR (n:`Run`) REQUIRE (n.`id`) IS UNIQUE;
+CREATE CONSTRAINT `signal_id` FOR (n:`Signal`) REQUIRE (n.`id`) IS UNIQUE;

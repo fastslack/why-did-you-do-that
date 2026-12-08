@@ -1,0 +1,1612 @@
+{
+ "generated": "2026-11-27T05:45:14.076Z",
+ "quick": false,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "evalFromDay": 270,
+ "costRatio": 10,
+ "params": {
+  "days": 540,
+  "contacts": 800,
+  "tenureMedianDays": 1278,
+  "actionGapDays": 40,
+  "signalGapDays": 75,
+  "organicLagDays": 120,
+  "bounceLagDays": 5,
+  "sources": [
+   {
+    "name": "email signature",
+    "share": 0.45,
+    "wrong": 0.01,
+    "stale": 0.03
+   },
+   {
+    "name": "web form",
+    "share": 0.25,
+    "wrong": 0.04,
+    "stale": 0
+   },
+   {
+    "name": "imported list",
+    "share": 0.2,
+    "wrong": 0.05,
+    "stale": 0.3
+   },
+   {
+    "name": "business card scan",
+    "share": 0.1,
+    "wrong": 0.1,
+    "stale": 0.05
+   }
+  ]
+ },
+ "summary": [
+  {
+   "policy": "never check",
+   "cost": 19.771247854636435,
+   "costMin": 18.633540372670808,
+   "costMax": 20.907380305247752,
+   "checksPer100": 0,
+   "wrongPer100": 1.9780374489652264,
+   "lagDays": 32.382818079787775
+  },
+  {
+   "policy": "always check",
+   "cost": 100,
+   "costMin": 100,
+   "costMax": 100,
+   "checksPer100": 100,
+   "wrongPer100": 0,
+   "lagDays": 29.008297588878577
+  },
+  {
+   "policy": "check if older than 30 days",
+   "cost": 96.6290802100077,
+   "costMin": 95.94026083298274,
+   "costMax": 97.03115199665481,
+   "checksPer100": 92.61579614247502,
+   "wrongPer100": 0.40123891313529503,
+   "lagDays": 29.700811919582424
+  },
+  {
+   "policy": "shipped trust rule",
+   "cost": 76.50923211616161,
+   "costMin": 76.08195693079657,
+   "costMax": 77.19814892721918,
+   "checksPer100": 73.5534281289596,
+   "wrongPer100": 0.2956497254681121,
+   "lagDays": 29.574002612802733
+  },
+  {
+   "policy": "survival, risk ≥ 0.1",
+   "cost": 61.661723652386826,
+   "costMin": 55.27976440891881,
+   "costMax": 65.83734058122516,
+   "checksPer100": 54.54737434886668,
+   "wrongPer100": 0.7109671969590314,
+   "lagDays": 30.290309394952516
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1",
+   "cost": 17.561129299963202,
+   "costMin": 17.327050760334117,
+   "costMax": 17.792180639765835,
+   "checksPer100": 1.7950161903421091,
+   "wrongPer100": 1.5767985358299312,
+   "lagDays": 31.676974860957547
+  },
+  {
+   "policy": "never check + linked mail",
+   "cost": 13.84997506429589,
+   "costMin": 11.565645748554294,
+   "costMax": 15.680535228935813,
+   "checksPer100": 0,
+   "wrongPer100": 1.386737998029002,
+   "lagDays": 23.38304687736506
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1 + linked mail",
+   "cost": 12.678347670700404,
+   "costMin": 10.901692011137289,
+   "costMax": 14.070666945431737,
+   "checksPer100": 1.428973673095875,
+   "wrongPer100": 1.126284668449951,
+   "lagDays": 22.92210777233946
+  },
+  {
+   "policy": "oracle (knows the truth)",
+   "cost": 1.70957583864982,
+   "costMin": 1.6063396872992075,
+   "costMax": 1.881664227472298,
+   "checksPer100": 1.710544840208363,
+   "wrongPer100": 0,
+   "lagDays": 29.008297588878577
+  }
+ ],
+ "main": [
+  {
+   "policy": "never check",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 0,
+   "wrong": 100,
+   "found": 0,
+   "lag": 36.16528925619835,
+   "cost": 20.907380305247752
+  },
+  {
+   "policy": "always check",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 4783,
+   "wrong": 0,
+   "found": 90,
+   "lag": 32.79032258064516,
+   "cost": 100
+  },
+  {
+   "policy": "check if older than 30 days",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 4451,
+   "wrong": 19,
+   "found": 72,
+   "lag": 33.49193548387097,
+   "cost": 97.03115199665481
+  },
+  {
+   "policy": "shipped trust rule",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 3409,
+   "wrong": 23,
+   "found": 70,
+   "lag": 33.596774193548384,
+   "cost": 76.08195693079657
+  },
+  {
+   "policy": "survival, risk ≥ 0.1",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 2829,
+   "wrong": 32,
+   "found": 62,
+   "lag": 33.88709677419355,
+   "cost": 65.83734058122516
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 111,
+   "wrong": 74,
+   "found": 24,
+   "lag": 35.19834710743802,
+   "cost": 17.792180639765835
+  },
+  {
+   "policy": "never check + linked mail",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 0,
+   "wrong": 75,
+   "found": 0,
+   "lag": 26.537190082644628,
+   "cost": 15.680535228935813
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1 + linked mail",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 83,
+   "wrong": 59,
+   "found": 15,
+   "lag": 25.958677685950413,
+   "cost": 14.070666945431737
+  },
+  {
+   "policy": "oracle (knows the truth)",
+   "seed": 1,
+   "actions": 4783,
+   "checks": 90,
+   "wrong": 0,
+   "found": 90,
+   "lag": 32.79032258064516,
+   "cost": 1.881664227472298
+  },
+  {
+   "policy": "never check",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 0,
+   "wrong": 94,
+   "found": 0,
+   "lag": 30.68686868686869,
+   "cost": 19.772822885990745
+  },
+  {
+   "policy": "always check",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 4754,
+   "wrong": 0,
+   "found": 78,
+   "lag": 27.683168316831683,
+   "cost": 100
+  },
+  {
+   "policy": "check if older than 30 days",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 4371,
+   "wrong": 19,
+   "found": 64,
+   "lag": 28.264705882352942,
+   "cost": 95.94026083298274
+  },
+  {
+   "policy": "shipped trust rule",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 3570,
+   "wrong": 10,
+   "found": 70,
+   "lag": 28.2,
+   "cost": 77.19814892721918
+  },
+  {
+   "policy": "survival, risk ≥ 0.1",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 2268,
+   "wrong": 36,
+   "found": 50,
+   "lag": 29.02970297029703,
+   "cost": 55.27976440891881
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 85,
+   "wrong": 75,
+   "found": 15,
+   "lag": 30.091836734693878,
+   "cost": 17.56415649978965
+  },
+  {
+   "policy": "never check + linked mail",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 0,
+   "wrong": 68,
+   "found": 0,
+   "lag": 22.942307692307693,
+   "cost": 14.30374421539756
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1 + linked mail",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 71,
+   "wrong": 55,
+   "found": 11,
+   "lag": 22.49514563106796,
+   "cost": 13.062684055532184
+  },
+  {
+   "policy": "oracle (knows the truth)",
+   "seed": 2,
+   "actions": 4754,
+   "checks": 78,
+   "wrong": 0,
+   "found": 78,
+   "lag": 27.683168316831683,
+   "cost": 1.6407236011779556
+  },
+  {
+   "policy": "never check",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 0,
+   "wrong": 87,
+   "found": 0,
+   "lag": 30.296296296296298,
+   "cost": 18.633540372670808
+  },
+  {
+   "policy": "always check",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 4669,
+   "wrong": 0,
+   "found": 75,
+   "lag": 26.55140186915888,
+   "cost": 100
+  },
+  {
+   "policy": "check if older than 30 days",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 4335,
+   "wrong": 19,
+   "found": 58,
+   "lag": 27.345794392523363,
+   "cost": 96.91582780038553
+  },
+  {
+   "policy": "shipped trust rule",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 3470,
+   "wrong": 9,
+   "found": 67,
+   "lag": 26.925233644859812,
+   "cost": 76.24759049046905
+  },
+  {
+   "policy": "survival, risk ≥ 0.1",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 2652,
+   "wrong": 33,
+   "found": 48,
+   "lag": 27.954128440366972,
+   "cost": 63.8680659670165
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 59,
+   "wrong": 75,
+   "found": 12,
+   "lag": 29.74074074074074,
+   "cost": 17.327050760334117
+  },
+  {
+   "policy": "never check + linked mail",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 0,
+   "wrong": 54,
+   "found": 0,
+   "lag": 20.669642857142858,
+   "cost": 11.565645748554294
+  },
+  {
+   "policy": "record of use, risk ≥ 0.1 + linked mail",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 49,
+   "wrong": 46,
+   "found": 8,
+   "lag": 20.3125,
+   "cost": 10.901692011137289
+  },
+  {
+   "policy": "oracle (knows the truth)",
+   "seed": 3,
+   "actions": 4669,
+   "checks": 75,
+   "wrong": 0,
+   "found": 75,
+   "lag": 26.55140186915888,
+   "cost": 1.6063396872992075
+  }
+ ],
+ "calibration": {
+  "baseRate": 0.023837801153715643,
+  "n": 11788,
+  "models": [
+   {
+    "model": "record of use",
+    "key": "risk_use",
+    "brier": 0.022280275671299588,
+    "skill": 0.04251411294398877,
+    "bins": [
+     {
+      "lo": 0,
+      "hi": 0.01,
+      "n": 6300,
+      "predicted": 0.004138753984886825,
+      "observed": 0.006825396825396826
+     },
+     {
+      "lo": 0.01,
+      "hi": 0.02,
+      "n": 2638,
+      "predicted": 0.014230552454273519,
+      "observed": 0.027293404094010616
+     },
+     {
+      "lo": 0.02,
+      "hi": 0.05,
+      "n": 2355,
+      "predicted": 0.030892094720851894,
+      "observed": 0.038641188959660296
+     },
+     {
+      "lo": 0.05,
+      "hi": 0.1,
+      "n": 234,
+      "predicted": 0.06886153828725858,
+      "observed": 0.07692307692307693
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 63,
+      "predicted": 0.12140515444219736,
+      "observed": 0.1746031746031746
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.4,
+      "n": 198,
+      "predicted": 0.2703036298188943,
+      "observed": 0.23232323232323232
+     }
+    ]
+   },
+   {
+    "model": "survival (Kaplan–Meier)",
+    "key": "risk_survival",
+    "brier": 0.04746710524388835,
+    "skill": -1.0398797591616367,
+    "bins": [
+     {
+      "lo": 0,
+      "hi": 0.01,
+      "n": 1,
+      "predicted": 0,
+      "observed": 0
+     },
+     {
+      "lo": 0.01,
+      "hi": 0.02,
+      "n": 41,
+      "predicted": 0.018516381266583844,
+      "observed": 0.04878048780487805
+     },
+     {
+      "lo": 0.02,
+      "hi": 0.05,
+      "n": 628,
+      "predicted": 0.038759999746504924,
+      "observed": 0.03821656050955414
+     },
+     {
+      "lo": 0.05,
+      "hi": 0.1,
+      "n": 3357,
+      "predicted": 0.07646705747288257,
+      "observed": 0.022341376228775692
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 5171,
+      "predicted": 0.13805787392972962,
+      "observed": 0.01798491587700638
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.4,
+      "n": 2427,
+      "predicted": 0.2943484395659907,
+      "observed": 0.03337453646477132
+     },
+     {
+      "lo": 0.4,
+      "hi": 1.0001,
+      "n": 163,
+      "predicted": 0.433531431372486,
+      "observed": 0.03680981595092025
+     }
+    ]
+   },
+   {
+    "model": "shipped trust (1 − share kept)",
+    "key": "risk_trust",
+    "brier": 0.04681534611469578,
+    "skill": -1.0118706726867477,
+    "bins": [
+     {
+      "lo": 0.05,
+      "hi": 0.1,
+      "n": 3558,
+      "predicted": 0.08689151208544357,
+      "observed": 0.01854974704890388
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 6387,
+      "predicted": 0.14108188507906713,
+      "observed": 0.021762956004383906
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.4,
+      "n": 1682,
+      "predicted": 0.3300713436385253,
+      "observed": 0.041617122473246136
+     },
+     {
+      "lo": 0.4,
+      "hi": 1.0001,
+      "n": 161,
+      "predicted": 0.40670807453415986,
+      "observed": 0.037267080745341616
+     }
+    ]
+   }
+  ],
+  "byAge": [
+   {
+    "lo": 0,
+    "hi": 30,
+    "n": 711,
+    "stale": 0.07876230661040788
+   },
+   {
+    "lo": 30,
+    "hi": 90,
+    "n": 1711,
+    "stale": 0.03623611922852133
+   },
+   {
+    "lo": 90,
+    "hi": 180,
+    "n": 2851,
+    "stale": 0.01578393546124167
+   },
+   {
+    "lo": 180,
+    "hi": 365,
+    "n": 5052,
+    "stale": 0.016429136975455266
+   },
+   {
+    "lo": 365,
+    "hi": 9999,
+    "n": 1463,
+    "stale": 0.023923444976076555
+   }
+  ],
+  "byUse": [
+   {
+    "first": true,
+    "n": 1130,
+    "stale": 0.09469026548672567
+   },
+   {
+    "first": false,
+    "n": 10658,
+    "stale": 0.01632576468380559
+   }
+  ]
+ },
+ "sweep": [
+  {
+   "family": "check if older than N days",
+   "policy": "check if older than 7 days",
+   "checks": 98.16015053313821,
+   "wrong": 0.10453690152623876
+  },
+  {
+   "family": "check if older than N days",
+   "policy": "check if older than 30 days",
+   "checks": 93.05874973865774,
+   "wrong": 0.3972402257997073
+  },
+  {
+   "family": "check if older than N days",
+   "policy": "check if older than 90 days",
+   "checks": 77.25277022789044,
+   "wrong": 0.9617394940413967
+  },
+  {
+   "family": "check if older than N days",
+   "policy": "check if older than 180 days",
+   "checks": 53.23019025716078,
+   "wrong": 1.275350198620113
+  },
+  {
+   "family": "check if older than N days",
+   "policy": "check if older than 365 days",
+   "checks": 12.356261760401422,
+   "wrong": 1.798034706251307
+  },
+  {
+   "family": "shipped trust below x",
+   "policy": "trust below 0.6",
+   "checks": 0,
+   "wrong": 2.0907380305247756
+  },
+  {
+   "family": "shipped trust below x",
+   "policy": "trust below 0.7",
+   "checks": 8.153878319046623,
+   "wrong": 1.881664227472298
+  },
+  {
+   "family": "shipped trust below x",
+   "policy": "trust below 0.8",
+   "checks": 14.091574325736985,
+   "wrong": 1.609868283504077
+  },
+  {
+   "family": "shipped trust below x",
+   "policy": "trust below 0.9",
+   "checks": 61.342253815596905,
+   "wrong": 0.3763328454944595
+  },
+  {
+   "family": "survival, risk ≥ x",
+   "policy": "survival, risk ≥ 0.05",
+   "checks": 76.96006690361698,
+   "wrong": 0.18816642274722975
+  },
+  {
+   "family": "survival, risk ≥ x",
+   "policy": "survival, risk ≥ 0.1",
+   "checks": 59.146978883545884,
+   "wrong": 0.669036169767928
+  },
+  {
+   "family": "survival, risk ≥ x",
+   "policy": "survival, risk ≥ 0.2",
+   "checks": 23.06084047668827,
+   "wrong": 1.4426092410620948
+  },
+  {
+   "family": "survival, risk ≥ x",
+   "policy": "survival, risk ≥ 0.3",
+   "checks": 8.73928496759356,
+   "wrong": 1.944386368388041
+  },
+  {
+   "family": "survival, risk ≥ x",
+   "policy": "survival, risk ≥ 0.5",
+   "checks": 0,
+   "wrong": 2.0907380305247756
+  },
+  {
+   "family": "record of use, risk ≥ x",
+   "policy": "record of use, risk ≥ 0.02",
+   "checks": 22.266360025088858,
+   "wrong": 0.7735730712941669
+  },
+  {
+   "family": "record of use, risk ≥ x",
+   "policy": "record of use, risk ≥ 0.05",
+   "checks": 5.101400794480452,
+   "wrong": 1.3798871001463515
+  },
+  {
+   "family": "record of use, risk ≥ x",
+   "policy": "record of use, risk ≥ 0.1",
+   "checks": 2.3207192138825006,
+   "wrong": 1.5471461425883337
+  },
+  {
+   "family": "record of use, risk ≥ x",
+   "policy": "record of use, risk ≥ 0.2",
+   "checks": 1.3589797198411038,
+   "wrong": 1.777127325946059
+  },
+  {
+   "family": "record of use, risk ≥ x",
+   "policy": "record of use, risk ≥ 0.4",
+   "checks": 0,
+   "wrong": 2.0907380305247756
+  }
+ ],
+ "sensitivity": [
+  {
+   "scenario": "people change jobs faster (median 2 years)",
+   "policy": "never check",
+   "cost": 31.020750366799415,
+   "checks": 0,
+   "wrong": 3.1020750366799414
+  },
+  {
+   "scenario": "people change jobs faster (median 2 years)",
+   "policy": "check if older than 30 days",
+   "cost": 96.10144623768602,
+   "checks": 92.32865227415637,
+   "wrong": 0.3772793963529658
+  },
+  {
+   "scenario": "people change jobs faster (median 2 years)",
+   "policy": "shipped trust rule",
+   "cost": 66.06581429469713,
+   "checks": 59.149025361559424,
+   "wrong": 0.6916788933137707
+  },
+  {
+   "scenario": "people change jobs faster (median 2 years)",
+   "policy": "survival, risk",
+   "cost": 67.9312513099979,
+   "checks": 62.90085935862503,
+   "wrong": 0.5030391951372878
+  },
+  {
+   "scenario": "people change jobs faster (median 2 years)",
+   "policy": "record of use, risk",
+   "cost": 29.11339341857053,
+   "checks": 2.703835673862922,
+   "wrong": 2.640955774470761
+  },
+  {
+   "scenario": "people change jobs faster (median 2 years)",
+   "policy": "record of use, risk + linked mail",
+   "cost": 20.477887235380425,
+   "checks": 1.1947180884510584,
+   "wrong": 1.9283169146929364
+  },
+  {
+   "scenario": "people change jobs slower (median 6 years)",
+   "policy": "never check",
+   "cost": 16.118633139909736,
+   "checks": 0,
+   "wrong": 1.6118633139909737
+  },
+  {
+   "scenario": "people change jobs slower (median 6 years)",
+   "policy": "check if older than 30 days",
+   "cost": 97.97979797979798,
+   "checks": 93.25166559209113,
+   "wrong": 0.4728132387706856
+  },
+  {
+   "scenario": "people change jobs slower (median 6 years)",
+   "policy": "shipped trust rule",
+   "cost": 82.35546958951214,
+   "checks": 81.06597893831936,
+   "wrong": 0.1289490651192779
+  },
+  {
+   "scenario": "people change jobs slower (median 6 years)",
+   "policy": "survival, risk",
+   "cost": 55.42660649043628,
+   "checks": 49.40898345153664,
+   "wrong": 0.6017623038899635
+  },
+  {
+   "scenario": "people change jobs slower (median 6 years)",
+   "policy": "record of use, risk",
+   "cost": 13.238770685579196,
+   "checks": 2.7079303675048356,
+   "wrong": 1.053084031807436
+  },
+  {
+   "scenario": "people change jobs slower (median 6 years)",
+   "policy": "record of use, risk + linked mail",
+   "cost": 10.444874274661508,
+   "checks": 1.6333548248441865,
+   "wrong": 0.8811519449817322
+  },
+  {
+   "scenario": "the office hears fast (news in 30 days)",
+   "policy": "never check",
+   "cost": 10.662763955676354,
+   "checks": 0,
+   "wrong": 1.0662763955676355
+  },
+  {
+   "scenario": "the office hears fast (news in 30 days)",
+   "policy": "check if older than 30 days",
+   "cost": 96.02759774200292,
+   "checks": 93.10056449926824,
+   "wrong": 0.29270332427346857
+  },
+  {
+   "scenario": "the office hears fast (news in 30 days)",
+   "policy": "shipped trust rule",
+   "cost": 73.69851557599833,
+   "checks": 69.3079657118963,
+   "wrong": 0.43905498641020285
+  },
+  {
+   "scenario": "the office hears fast (news in 30 days)",
+   "policy": "survival, risk",
+   "cost": 68.22078193602341,
+   "checks": 64.03930587497386,
+   "wrong": 0.41814760610495505
+  },
+  {
+   "scenario": "the office hears fast (news in 30 days)",
+   "policy": "record of use, risk",
+   "cost": 10.60004181476061,
+   "checks": 1.191720677399122,
+   "wrong": 0.940832113736149
+  },
+  {
+   "scenario": "the office hears fast (news in 30 days)",
+   "policy": "record of use, risk + linked mail",
+   "cost": 8.509303784235835,
+   "checks": 1.191720677399122,
+   "wrong": 0.7317583106836713
+  },
+  {
+   "scenario": "the office hears slowly (news in a year)",
+   "policy": "never check",
+   "cost": 26.343299184612167,
+   "checks": 0,
+   "wrong": 2.6343299184612166
+  },
+  {
+   "scenario": "the office hears slowly (news in a year)",
+   "policy": "check if older than 30 days",
+   "cost": 98.07652101191721,
+   "checks": 93.05874973865774,
+   "wrong": 0.5017771273259461
+  },
+  {
+   "scenario": "the office hears slowly (news in a year)",
+   "policy": "shipped trust rule",
+   "cost": 77.96362115826886,
+   "checks": 71.90048086974701,
+   "wrong": 0.6063140288521849
+  },
+  {
+   "scenario": "the office hears slowly (news in a year)",
+   "policy": "survival, risk",
+   "cost": 66.48546937068785,
+   "checks": 58.12251724858876,
+   "wrong": 0.8362952122099101
+  },
+  {
+   "scenario": "the office hears slowly (news in a year)",
+   "policy": "record of use, risk",
+   "cost": 22.120008362952124,
+   "checks": 2.467070876019235,
+   "wrong": 1.9652937486932889
+  },
+  {
+   "scenario": "the office hears slowly (news in a year)",
+   "policy": "record of use, risk + linked mail",
+   "cost": 17.03951494877692,
+   "checks": 1.777127325946059,
+   "wrong": 1.5262387622830857
+  },
+  {
+   "scenario": "sources all as good as signatures",
+   "policy": "never check",
+   "cost": 17.22689075630252,
+   "checks": 0,
+   "wrong": 1.7226890756302522
+  },
+  {
+   "scenario": "sources all as good as signatures",
+   "policy": "check if older than 30 days",
+   "cost": 94.49579831932773,
+   "checks": 93.4453781512605,
+   "wrong": 0.10504201680672269
+  },
+  {
+   "scenario": "sources all as good as signatures",
+   "policy": "shipped trust rule",
+   "cost": 78.23529411764706,
+   "checks": 75.50420168067227,
+   "wrong": 0.27310924369747897
+  },
+  {
+   "scenario": "sources all as good as signatures",
+   "policy": "survival, risk",
+   "cost": 50.357142857142854,
+   "checks": 41.11344537815126,
+   "wrong": 0.9243697478991597
+  },
+  {
+   "scenario": "sources all as good as signatures",
+   "policy": "record of use, risk",
+   "cost": 17.247899159663866,
+   "checks": 0.02100840336134454,
+   "wrong": 1.7226890756302522
+  },
+  {
+   "scenario": "sources all as good as signatures",
+   "policy": "record of use, risk + linked mail",
+   "cost": 12.394957983193278,
+   "checks": 0,
+   "wrong": 1.2394957983193278
+  },
+  {
+   "scenario": "a wrong send costs 3 checks",
+   "policy": "never check",
+   "cost": 6.272214091574326,
+   "checks": 0,
+   "wrong": 2.0907380305247756
+  },
+  {
+   "scenario": "a wrong send costs 3 checks",
+   "policy": "check if older than 30 days",
+   "cost": 94.25047041605687,
+   "checks": 93.05874973865774,
+   "wrong": 0.3972402257997073
+  },
+  {
+   "scenario": "a wrong send costs 3 checks",
+   "policy": "shipped trust rule",
+   "cost": 72.71586870165169,
+   "checks": 71.27325946058959,
+   "wrong": 0.48086974702069835
+  },
+  {
+   "scenario": "a wrong send costs 3 checks",
+   "policy": "survival, risk",
+   "cost": 8.781099728204056,
+   "checks": 2.5088856366297305,
+   "wrong": 2.0907380305247756
+  },
+  {
+   "scenario": "a wrong send costs 3 checks",
+   "policy": "record of use, risk",
+   "cost": 6.272214091574326,
+   "checks": 0,
+   "wrong": 2.0907380305247756
+  },
+  {
+   "scenario": "a wrong send costs 3 checks",
+   "policy": "record of use, risk + linked mail",
+   "cost": 4.704160568680744,
+   "checks": 0,
+   "wrong": 1.5680535228935815
+  },
+  {
+   "scenario": "a wrong send costs 50 checks",
+   "policy": "never check",
+   "cost": 104.53690152623875,
+   "checks": 0,
+   "wrong": 2.0907380305247756
+  },
+  {
+   "scenario": "a wrong send costs 50 checks",
+   "policy": "check if older than 30 days",
+   "cost": 112.9207610286431,
+   "checks": 93.05874973865774,
+   "wrong": 0.3972402257997073
+  },
+  {
+   "scenario": "a wrong send costs 50 checks",
+   "policy": "shipped trust rule",
+   "cost": 95.31674681162451,
+   "checks": 71.27325946058959,
+   "wrong": 0.48086974702069835
+  },
+  {
+   "scenario": "a wrong send costs 50 checks",
+   "policy": "survival, risk",
+   "cost": 81.53878319046623,
+   "checks": 81.53878319046623,
+   "wrong": 0
+  },
+  {
+   "scenario": "a wrong send costs 50 checks",
+   "policy": "record of use, risk",
+   "cost": 60.945013589797206,
+   "checks": 22.266360025088858,
+   "wrong": 0.7735730712941669
+  },
+  {
+   "scenario": "a wrong send costs 50 checks",
+   "policy": "record of use, risk + linked mail",
+   "cost": 51.223081747856995,
+   "checks": 14.635166213673426,
+   "wrong": 0.7317583106836713
+  }
+ ],
+ "survival": [
+  {
+   "source": "business card scan",
+   "n": 92,
+   "events": 26,
+   "estimate": [
+    {
+     "t": 0,
+     "s": 0.8152173913043479
+    },
+    {
+     "t": 28,
+     "s": 0.8043478260869567
+    },
+    {
+     "t": 33,
+     "s": 0.7934782608695654
+    },
+    {
+     "t": 47,
+     "s": 0.7826086956521741
+    },
+    {
+     "t": 105,
+     "s": 0.7715860379669321
+    },
+    {
+     "t": 139,
+     "s": 0.7598953404219786
+    },
+    {
+     "t": 158,
+     "s": 0.7474380397593232
+    },
+    {
+     "t": 229,
+     "s": 0.7315351027431674
+    },
+    {
+     "t": 325,
+     "s": 0.7079371962030652
+    },
+    {
+     "t": 374,
+     "s": 0.6784398130279374
+    }
+   ],
+   "truth": [
+    {
+     "t": 0,
+     "s": 0.855
+    },
+    {
+     "t": 30,
+     "s": 0.8412008113644497
+    },
+    {
+     "t": 60,
+     "s": 0.8276243333803608
+    },
+    {
+     "t": 90,
+     "s": 0.8142669716310191
+    },
+    {
+     "t": 120,
+     "s": 0.8011251897114464
+    },
+    {
+     "t": 180,
+     "s": 0.7754745041978374
+    },
+    {
+     "t": 240,
+     "s": 0.750645110631814
+    },
+    {
+     "t": 300,
+     "s": 0.7266107126220847
+    },
+    {
+     "t": 360,
+     "s": 0.7033458557437213
+    },
+    {
+     "t": 420,
+     "s": 0.6808259005798092
+    },
+    {
+     "t": 480,
+     "s": 0.6590269966262555
+    }
+   ]
+  },
+  {
+   "source": "email signature",
+   "n": 354,
+   "events": 65,
+   "estimate": [
+    {
+     "t": 0,
+     "s": 0.9661016949152542
+    },
+    {
+     "t": 1,
+     "s": 0.9632768361581922
+    },
+    {
+     "t": 6,
+     "s": 0.96045197740113
+    },
+    {
+     "t": 16,
+     "s": 0.9576271186440678
+    },
+    {
+     "t": 24,
+     "s": 0.9519774011299436
+    },
+    {
+     "t": 25,
+     "s": 0.9491525423728814
+    },
+    {
+     "t": 40,
+     "s": 0.9463276836158192
+    },
+    {
+     "t": 41,
+     "s": 0.943502824858757
+    },
+    {
+     "t": 51,
+     "s": 0.940677966101695
+    },
+    {
+     "t": 53,
+     "s": 0.9378531073446328
+    },
+    {
+     "t": 57,
+     "s": 0.9350282485875706
+    },
+    {
+     "t": 63,
+     "s": 0.9265536723163841
+    },
+    {
+     "t": 68,
+     "s": 0.9237288135593219
+    },
+    {
+     "t": 70,
+     "s": 0.9209039548022597
+    },
+    {
+     "t": 78,
+     "s": 0.9180790960451976
+    },
+    {
+     "t": 82,
+     "s": 0.9152542372881354
+    },
+    {
+     "t": 83,
+     "s": 0.9124293785310732
+    },
+    {
+     "t": 84,
+     "s": 0.909604519774011
+    },
+    {
+     "t": 86,
+     "s": 0.906779661016949
+    },
+    {
+     "t": 89,
+     "s": 0.9039548022598868
+    },
+    {
+     "t": 95,
+     "s": 0.9011210881462194
+    },
+    {
+     "t": 97,
+     "s": 0.8982784348713102
+    },
+    {
+     "t": 113,
+     "s": 0.8953332596750109
+    },
+    {
+     "t": 114,
+     "s": 0.8923880844787115
+    },
+    {
+     "t": 115,
+     "s": 0.8894233400120048
+    },
+    {
+     "t": 124,
+     "s": 0.8863980905561817
+    },
+    {
+     "t": 135,
+     "s": 0.883330969135572
+    },
+    {
+     "t": 153,
+     "s": 0.8801535196063074
+    },
+    {
+     "t": 156,
+     "s": 0.8769529613531936
+    },
+    {
+     "t": 184,
+     "s": 0.8733881119167985
+    },
+    {
+     "t": 185,
+     "s": 0.8698232624804034
+    },
+    {
+     "t": 213,
+     "s": 0.8659914419408421
+    },
+    {
+     "t": 219,
+     "s": 0.8621080722460401
+    },
+    {
+     "t": 236,
+     "s": 0.8580795298523671
+    },
+    {
+     "t": 244,
+     "s": 0.8539342181139499
+    },
+    {
+     "t": 269,
+     "s": 0.8493183574754961
+    },
+    {
+     "t": 277,
+     "s": 0.8445199486761996
+    },
+    {
+     "t": 286,
+     "s": 0.8396941203980499
+    },
+    {
+     "t": 312,
+     "s": 0.834241561174686
+    },
+    {
+     "t": 313,
+     "s": 0.828789001951322
+    },
+    {
+     "t": 317,
+     "s": 0.8231890762624616
+    },
+    {
+     "t": 334,
+     "s": 0.8171362154075906
+    },
+    {
+     "t": 343,
+     "s": 0.8109923340887365
+    },
+    {
+     "t": 354,
+     "s": 0.8047055718089788
+    },
+    {
+     "t": 363,
+     "s": 0.7981632500869545
+    },
+    {
+     "t": 376,
+     "s": 0.7909725901762612
+    },
+    {
+     "t": 420,
+     "s": 0.7820852577023706
+    },
+    {
+     "t": 421,
+     "s": 0.7641062862609368
+    },
+    {
+     "t": 442,
+     "s": 0.7527017148242063
+    },
+    {
+     "t": 456,
+     "s": 0.740362342450039
+    }
+   ],
+   "truth": [
+    {
+     "t": 0,
+     "s": 0.9602999999999999
+    },
+    {
+     "t": 30,
+     "s": 0.9448013323430188
+    },
+    {
+     "t": 60,
+     "s": 0.9295528039124683
+    },
+    {
+     "t": 90,
+     "s": 0.9145503776108393
+    },
+    {
+     "t": 120,
+     "s": 0.8997900814969614
+    },
+    {
+     "t": 180,
+     "s": 0.8709803115569394
+    },
+    {
+     "t": 240,
+     "s": 0.8430929821517322
+    },
+    {
+     "t": 300,
+     "s": 0.8160985582818572
+    },
+    {
+     "t": 360,
+     "s": 0.7899684506090007
+    },
+    {
+     "t": 420,
+     "s": 0.7646749851775331
+    },
+    {
+     "t": 480,
+     "s": 0.7401913741054891
+    }
+   ]
+  },
+  {
+   "source": "imported list",
+   "n": 145,
+   "events": 50,
+   "estimate": [
+    {
+     "t": 0,
+     "s": 0.7103448275862069
+    },
+    {
+     "t": 11,
+     "s": 0.7034482758620689
+    },
+    {
+     "t": 32,
+     "s": 0.696551724137931
+    },
+    {
+     "t": 37,
+     "s": 0.6827586206896551
+    },
+    {
+     "t": 39,
+     "s": 0.6758620689655171
+    },
+    {
+     "t": 118,
+     "s": 0.6682681131344439
+    },
+    {
+     "t": 255,
+     "s": 0.6567462491148846
+    },
+    {
+     "t": 384,
+     "s": 0.6355608862402109
+    }
+   ],
+   "truth": [
+    {
+     "t": 0,
+     "s": 0.6649999999999999
+    },
+    {
+     "t": 30,
+     "s": 0.6542672977279053
+    },
+    {
+     "t": 60,
+     "s": 0.6437078148513917
+    },
+    {
+     "t": 90,
+     "s": 0.6333187557130149
+    },
+    {
+     "t": 120,
+     "s": 0.6230973697755694
+    },
+    {
+     "t": 180,
+     "s": 0.6031468365983179
+    },
+    {
+     "t": 240,
+     "s": 0.5838350860469664
+    },
+    {
+     "t": 300,
+     "s": 0.5651416653727325
+    },
+    {
+     "t": 360,
+     "s": 0.547046776689561
+    },
+    {
+     "t": 420,
+     "s": 0.5295312560065182
+    },
+    {
+     "t": 480,
+     "s": 0.512576552931532
+    }
+   ]
+  },
+  {
+   "source": "web form",
+   "n": 209,
+   "events": 42,
+   "estimate": [
+    {
+     "t": 0,
+     "s": 0.9425837320574163
+    },
+    {
+     "t": 5,
+     "s": 0.937799043062201
+    },
+    {
+     "t": 11,
+     "s": 0.9330143540669857
+    },
+    {
+     "t": 19,
+     "s": 0.9282296650717704
+    },
+    {
+     "t": 20,
+     "s": 0.9234449760765551
+    },
+    {
+     "t": 28,
+     "s": 0.9186602870813397
+    },
+    {
+     "t": 29,
+     "s": 0.9138755980861244
+    },
+    {
+     "t": 38,
+     "s": 0.9090909090909092
+    },
+    {
+     "t": 47,
+     "s": 0.9043062200956938
+    },
+    {
+     "t": 59,
+     "s": 0.8995215311004785
+    },
+    {
+     "t": 70,
+     "s": 0.8947368421052632
+    },
+    {
+     "t": 72,
+     "s": 0.8899521531100478
+    },
+    {
+     "t": 102,
+     "s": 0.8850890265903207
+    },
+    {
+     "t": 104,
+     "s": 0.8802259000705938
+    },
+    {
+     "t": 137,
+     "s": 0.8747924068602815
+    },
+    {
+     "t": 146,
+     "s": 0.8693249543174048
+    },
+    {
+     "t": 152,
+     "s": 0.863857501774528
+    },
+    {
+     "t": 160,
+     "s": 0.8582480374772908
+    },
+    {
+     "t": 165,
+     "s": 0.8525263838941088
+    },
+    {
+     "t": 169,
+     "s": 0.846804730310927
+    },
+    {
+     "t": 171,
+     "s": 0.841083076727745
+    },
+    {
+     "t": 187,
+     "s": 0.8351599564690989
+    },
+    {
+     "t": 192,
+     "s": 0.8291945282086054
+    },
+    {
+     "t": 198,
+     "s": 0.8230523465181713
+    },
+    {
+     "t": 250,
+     "s": 0.8082225745088348
+    },
+    {
+     "t": 253,
+     "s": 0.8007390321522715
+    },
+    {
+     "t": 294,
+     "s": 0.7922205318102261
+    },
+    {
+     "t": 320,
+     "s": 0.7825593058125404
+    },
+    {
+     "t": 353,
+     "s": 0.7707023466335625
+    },
+    {
+     "t": 388,
+     "s": 0.7546460477453633
+    }
+   ],
+   "truth": [
+    {
+     "t": 0,
+     "s": 0.96
+    },
+    {
+     "t": 30,
+     "s": 0.9445061741635926
+    },
+    {
+     "t": 60,
+     "s": 0.9292624094095279
+    },
+    {
+     "t": 90,
+     "s": 0.9142646699014951
+    },
+    {
+     "t": 120,
+     "s": 0.899508984939168
+    },
+    {
+     "t": 180,
+     "s": 0.8707082152396771
+    },
+    {
+     "t": 240,
+     "s": 0.8428295979023878
+    },
+    {
+     "t": 300,
+     "s": 0.8158436071546213
+    },
+    {
+     "t": 360,
+     "s": 0.7897216625894415
+    },
+    {
+     "t": 420,
+     "s": 0.7644360988966279
+    },
+    {
+     "t": 480,
+     "s": 0.7399601365628132
+    }
+   ]
+  }
+ ]
+}

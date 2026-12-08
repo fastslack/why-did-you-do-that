@@ -1,0 +1,16 @@
+node_modules/
+*.log
+# ...but the store's write-ahead log is data: without it Relate cannot open the store
+!data/**/wal/*.log
+.DS_Store
+# Local notes, not part of the submission
+ORIGEN.md
+.claude/
+# Production notes and earlier drafts (Spanish / Kernl-based), not part of the entry
+submission/SHOTLIST.md
+submission/VIDEO.md
+submission/VIDEO-kernl-draft.md
+submission/DEVPOST-kernl-draft.md
+submission/relate-3d-analisis.html
+submission/presentation.html
+submission/voice-samples.mp3

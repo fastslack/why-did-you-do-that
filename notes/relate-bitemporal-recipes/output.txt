@@ -1,0 +1,27 @@
+
+── 1 · Chloé as of Nov 10, 14:30 — known, stale, or not yet known  (0.38 ms in the engine)
+   predicate: email · value: chloe.laurent@kestrel-logistics.example · state: STALE
+   predicate: email · value: chloe@brightwater.example · state: not yet known
+   predicate: lives_in · value: Lyon · state: known
+   predicate: role · value: Head of purchasing · state: known
+   predicate: works_at · value: Kestrel Logistics · state: STALE
+   predicate: works_at · value: Brightwater · state: not yet known
+
+── 2 · What changed in the memory between Nov 11 and Nov 13  (0.28 ms in the engine)
+   at: 2026-11-12 14:50 · who: Chloé Laurent · what: learned · fact: email = chloe@brightwater.example
+   at: 2026-11-12 14:50 · who: Chloé Laurent · what: learned · fact: works_at = Brightwater
+   at: 2026-11-12 14:50 · who: Chloé Laurent · what: learned it ended · fact: email = chloe.laurent@kestrel-logistics.example
+   at: 2026-11-12 14:50 · who: Chloé Laurent · what: learned it ended · fact: works_at = Kestrel Logistics
+
+── 3 · Why did Bruno write what he wrote? Late information, or a wrong belief?  (0.47 ms in the engine)
+   agent: Bruno · Sales · acted_at: 2026-10-15 11:00 · predicate: role · believed: Head of sales · written_by: Anna · CRM from a guess · truth: Head of purchasing · verdict: wrong belief · true_days_before: — · learned_days_after: 4
+   agent: Bruno · Sales · acted_at: 2026-11-10 14:30 · predicate: email · believed: chloe.laurent@kestrel-logistics.example · written_by: Anna · CRM from email signature · truth: chloe@brightwater.example · verdict: late information · true_days_before: 9 · learned_days_after: 2
+   agent: Bruno · Sales · acted_at: 2026-11-10 14:30 · predicate: works_at · believed: Kestrel Logistics · written_by: Anna · CRM from email signature · truth: Brightwater · verdict: late information · true_days_before: 9 · learned_days_after: 2
+
+── 4 · Audit: every action any agent took while holding a stale belief  (0.39 ms in the engine)
+   agent: Bruno · Sales · at: 2026-10-15 11:00 · action: email_send · on: Chloé Laurent · stale_beliefs: [role = Head of sales]
+   agent: Bruno · Sales · at: 2026-11-10 14:30 · action: email_send · on: Chloé Laurent · stale_beliefs: [email = chloe.laurent@kestrel-logistics.example, works_at = Kestrel Logistics]
+
+── 5 · Where has Chloé worked, as the memory has it now — the REPLACES chain  (0.23 ms in the engine)
+   value: Kestrel Logistics · true_from: 2024-03-01 00:00 · true_until: 2026-11-01 00:00 · recorded: 2026-10-02 10:00 · steps_back: 1
+   value: Brightwater · true_from: 2026-11-01 00:00 · true_until: — · recorded: 2026-11-12 14:50 · steps_back: 0

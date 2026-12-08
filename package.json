@@ -1,0 +1,39 @@
+{
+  "name": "why-did-you-do-that",
+  "version": "0.1.0",
+  "description": "Agent memory that knows when: bi-temporal facts, provenance and lessons in an embedded Relate graph, so an agent can tell late information from a wrong belief.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "demo": "node --experimental-strip-types --no-warnings src/demo.ts",
+    "start": "node --experimental-strip-types --no-warnings src/server.ts",
+    "seed": "node --experimental-strip-types --no-warnings src/seed.ts",
+    "cypher": "node --experimental-strip-types --no-warnings src/cypher.ts",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "bench": "node --experimental-strip-types --no-warnings src/bench.ts",
+    "cypher-check": "node --experimental-strip-types --no-warnings tools/relate-cypher-check.ts",
+    "build:site": "node --experimental-strip-types --no-warnings tools/build-site.ts",
+    "site": "node --experimental-strip-types --no-warnings tools/serve-site.ts",
+    "experiment": "node --experimental-strip-types --no-warnings experiment/run.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@relate/relate": "1.4.0",
+    "@relate/relate-wasm": "1.4.0",
+    "three": "0.170.0",
+    "typescript": "^5.9.0",
+    "zod": "^4.6.7"
+  },
+  "keywords": [
+    "relate",
+    "relate-neo4j-hackathon",
+    "agents",
+    "memory",
+    "mcp",
+    "bitemporal",
+    "graph"
+  ]
+}
